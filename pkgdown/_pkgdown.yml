@@ -96,7 +96,6 @@ reference:
       - create_se_from_dir
       - filter_annotation
       - get_GRangesList
-      - demultiplex_sockeye
       - scmixology_lib10
       - scmixology_lib10_transcripts
       - scmixology_lib90
